@@ -1,0 +1,150 @@
+<resources>
+    <string name="app_name">CardLens</string>
+    <string name="app_tagline">Vizitkalarni skanerlang. Kontaktlarni saqlang. O\'z vaqtida bog\'laning.</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Asosiy</string>
+    <string name="nav_contacts">Kontaktlar</string>
+    <string name="nav_scan">Skaner</string>
+    <string name="nav_followups">Eslatmalar</string>
+    <string name="nav_settings">Sozlamalar</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title_1">Vizitkalarni skanerlang</string>
+    <string name="onboarding_desc_1">Kamerangiz yordamida vizitkalarni bir zumda skanerlang. CardLens ma\'lumotlarni avtomatik o\'qiydi.</string>
+    <string name="onboarding_title_2">Kontaktlarni tartibga soling</string>
+    <string name="onboarding_desc_2">Barcha skanerlangan kontaktlar bir joyda. Qidiring, filtrlang va uchrashganlaringizni kuzatib boring.</string>
+    <string name="onboarding_title_3">Eslatmalarni o\'tkazib yubormang</string>
+    <string name="onboarding_desc_3">Eslatmalar o\'rnating va kim bilan, qachon bog\'lanishni bilib boring.</string>
+    <string name="onboarding_next">Keyingi</string>
+    <string name="onboarding_get_started">Boshlash</string>
+    <string name="onboarding_skip">O\'tkazib yuborish</string>
+
+    <!-- Home -->
+    <string name="home_greeting">Salom!</string>
+    <string name="home_network_snapshot">Bugungi tarmog\'ingiz</string>
+    <string name="home_contacts_label">Kontaktlar</string>
+    <string name="home_due_today">Bugun muddati</string>
+    <string name="home_action_needed">Harakat talab qilinadi</string>
+    <string name="home_recent_scans">Oxirgi skanerlar</string>
+    <string name="home_view_all_tasks">Barcha vazifalarni ko\'rish</string>
+    <string name="home_no_contacts">Hali kontaktlar yo\'q. Vizitkani skanerlashdan boshlang!</string>
+    <string name="home_scan_cta">Vizitka skanerlash</string>
+
+    <!-- Contacts -->
+    <string name="contacts_search_placeholder">Ism, kompaniya yoki teglar bo\'yicha qidirish</string>
+    <string name="contacts_filter_all">Barchasi</string>
+    <string name="contacts_no_results">Qidiruv bo\'yicha kontakt topilmadi.</string>
+    <string name="contacts_empty">Hali kontaktlar yo\'q. Birinchi vizitkangizni skanerlang!</string>
+    <string name="contacts_delete_title">Kontaktni o\'chirish</string>
+    <string name="contacts_delete_message">Bu kontaktni o\'chirishni xohlaysizmi?</string>
+    <string name="contacts_delete_confirm">O\'chirish</string>
+
+    <!-- Contact Profile -->
+    <string name="contact_details">Kontakt tafsilotlari</string>
+    <string name="contact_edit">Kontaktni tahrirlash</string>
+    <string name="contact_back">Orqaga</string>
+    <string name="contact_delete_icon">O\'chirish</string>
+    <string name="contact_edit_icon">Tahrirlash</string>
+    <string name="contact_save_changes">O\'zgarishlarni saqlash</string>
+    <string name="contact_delete_confirm_message">%s ni o\'chirishni xohlaysizmi? Bu qaytarib bo\'lmaydi.</string>
+    <string name="contact_updated">Kontakt yangilandi</string>
+    <string name="contact_deleted">Kontakt o\'chirildi</string>
+    <string name="contact_status_changed">Holat %s ga o\'zgartirildi</string>
+    <string name="contact_date_met">Uchrashilgan sana: %s</string>
+    <string name="contact_relationship_notes">Munosabat eslatmalari</string>
+    <string name="contact_info_name">Ism</string>
+    <string name="contact_info_title">Lavozim</string>
+    <string name="contact_info_company">Kompaniya</string>
+    <string name="contact_info_email">Elektron pochta</string>
+    <string name="contact_info_phone">Telefon</string>
+    <string name="contact_info_met">Uchrashilgan</string>
+    <string name="contact_card_image">Vizitka rasmi</string>
+    <string name="contact_unknown">Noma\'lum kontakt</string>
+    <string name="contact_job_at_company">%1$s, %2$s</string>
+
+    <!-- Scan -->
+    <string name="scan_capture_title">Vizitkani suratga olish</string>
+    <string name="scan_upload_gallery">Galeriyadan yuklash</string>
+    <string name="scan_processing">Rasm qayta ishlanmoqda…</string>
+    <string name="scan_review_title">Ma\'lumotlarni tekshirish</string>
+    <string name="scan_set_reminder">Eslatma o\'rnatish</string>
+    <string name="scan_retake">Qayta olish</string>
+    <string name="scan_save_contact">Kontaktni saqlash</string>
+    <string name="scan_flash_on">Fleshni o\'chirish</string>
+    <string name="scan_flash_off">Fleshni yoqish</string>
+    <string name="scan_error_ocr">Vizitkani avtomatik o\'qib bo\'lmadi.</string>
+    <string name="scan_reading">Vizitka o\'qilmoqda…</string>
+    <string name="scan_error_save">Kontaktni saqlab bo\'lmadi</string>
+
+    <!-- Follow-ups -->
+    <string name="followups_title">Eslatmalar</string>
+    <string name="followups_due_today">Bugun muddati</string>
+    <string name="followups_upcoming">Kelgusi</string>
+    <string name="followups_completed">Bajarilgan</string>
+    <string name="followups_empty_due">Muddati kelgan eslatmalar yo\'q.</string>
+    <string name="followups_empty">Hali eslatmalar yo\'q.</string>
+    <string name="followups_mark_done">Bajarilgan deb belgilash</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Sozlamalar</string>
+    <string name="settings_profile">Profil</string>
+    <string name="settings_local_account">Mahalliy kontakt kutubxonasi</string>
+    <string name="settings_notifications">Bildirishnomalar</string>
+    <string name="settings_notifications_desc">Mahalliy eslatmalar ruxsat berilganda ishlaydi</string>
+    <string name="settings_export">Kontaktlarni eksport qilish (CSV)</string>
+    <string name="settings_privacy">Maxfiylik</string>
+    <string name="settings_privacy_desc">Hamma narsa qurilmangizda qoladi. Hisob yoki internet talab qilinmaydi.</string>
+    <string name="settings_storage">Xotira</string>
+    <string name="settings_storage_desc">Kontaktlar va vizitka rasmlari faqat shu qurilmada saqlanadi</string>
+    <string name="settings_app_version">Ilova versiyasi</string>
+    <string name="settings_app_version_value">1.1.3</string>
+    <string name="settings_language">Til</string>
+    <string name="settings_offline_note">CardLens to\'liq oflayn ishlaydi. Ma\'lumotlaringiz hech qachon qurilmangizni tark etmaydi.</string>
+    <string name="language_english">Ingliz tili</string>
+    <string name="language_uzbek">O\'zbek tili</string>
+
+    <!-- Labels for editable fields -->
+    <string name="field_full_name">To\'liq ism</string>
+    <string name="field_company">Kompaniya</string>
+    <string name="field_job_title">Lavozim</string>
+    <string name="field_email">Elektron pochta</string>
+    <string name="field_phone">Telefon</string>
+    <string name="field_website">Veb-sayt</string>
+    <string name="field_address">Manzil</string>
+    <string name="field_notes">Eslatmalar</string>
+    <string name="field_location_met">Uchrashilgan joy</string>
+
+    <!-- Reminder presets -->
+    <string name="reminder_later_today">Bugun keyinroq</string>
+    <string name="reminder_tomorrow">Ertaga</string>
+    <string name="reminder_three_days">3 kundan keyin</string>
+    <string name="reminder_next_week">Keyingi hafta</string>
+
+    <!-- Quick actions -->
+    <string name="action_call">Qo\'ng\'iroq</string>
+    <string name="action_email">Pochta</string>
+    <string name="action_copy">Nusxa</string>
+
+    <!-- Contact status labels -->
+    <string name="status_new">Yangi</string>
+    <string name="status_follow_up_needed">Bog\'lanish kerak</string>
+    <string name="status_contacted">Bog\'langan</string>
+    <string name="status_meeting_scheduled">Uchrashuv belgilangan</string>
+    <string name="status_converted">Konvertatsiya qilingan</string>
+    <string name="status_archived">Arxivlangan</string>
+
+    <!-- General -->
+    <string name="loading">Yuklanmoqda…</string>
+    <string name="ok">OK</string>
+    <string name="delete">O\'chirish</string>
+    <string name="cancel">Bekor qilish</string>
+
+    <!-- Export -->
+    <string name="export_subject">CardLens Kontaktlar Eksporti</string>
+
+    <!-- Notifications -->
+    <string name="notification_channel_followups">Eslatma bildirishnomalari</string>
+    <string name="notification_default_title">Kontaktingiz bilan bog\'laning</string>
+    <string name="notification_content_title">CardLens eslatmasi</string>
+</resources>
